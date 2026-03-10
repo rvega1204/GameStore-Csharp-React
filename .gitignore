@@ -1,0 +1,189 @@
+# ========================================
+# GameStore Project .gitignore
+# Covers: ASP.NET Core API + React Frontend
+# ========================================
+
+# ========================================
+# IDE & Editor Files
+# ========================================
+.vscode/
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.editorconfig
+*.code-workspace
+
+# ========================================
+# .NET / ASP.NET Core
+# ========================================
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Entity Framework Core
+*.db
+*.sqlite
+*.sqlite3
+GameStore.db
+
+# Package Management
+packages/
+.nuget/
+*.nupkg
+*.snupkg
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Cache
+.vs/
+.vscode/
+.vsconfig
+
+# NuGet
+.nuget/
+project.lock.json
+project.assets.json
+nuget.config
+
+# Resharper
+_ReSharper*/
+*.resharper
+*.resharper.user
+
+# ========================================
+# Node.js / React / npm
+# ========================================
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Production build
+dist/
+build/
+.next/
+out/
+
+# Development
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Testing
+coverage/
+.nyc_output/
+.c8rc
+.mocharc.js
+
+# Vite
+dist-prev/
+
+# Node version managers
+.nvmrc
+.node-version
+
+# ========================================
+# OS Specific
+# ========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+.*
+!.git*
+!.env.example
+
+# ========================================
+# Backup & Temporary Files
+# ========================================
+*.bak
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+*~
+.#*
+
+# ========================================
+# Build Output & Artifacts
+# ========================================
+publish/
+PublishProfiles/
+FodyWeavers.xsd
+*.rar
+*.zip
+*.tar.gz
+*.7z
+
+# ========================================
+# Local Configuration
+# ========================================
+app.development.properties
+app.production.properties
+local.settings.json
+
+# ========================================
+# SSL Certificates (Local Development)
+# ========================================
+*.pfx
+*.pem
+*.crt
+*.key
+*.p12
+
+# ========================================
+# IDE Launch Settings (User Specific)
+# ========================================
+Properties/launchSettings.json
+
+# ========================================
+# Miscellaneous
+# ========================================
+*.stackdump
+core.*
+*.mp3
+*.mp4
+*.mov
+*.pdf
+*.log
