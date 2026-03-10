@@ -55,34 +55,34 @@ The GameStore is built with a **separation of concerns** architecture:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    User Interface (React)                    │
+│                    User Interface (React)                   │
 │  Pages: GameListPage, GameDetailPage, GameFormPage          │
 │  Components: GameCard, Forms, Navigation                    │
 └──────────────────────────────┬──────────────────────────────┘
                                │
 ┌──────────────────────────────▼──────────────────────────────┐
-│              State Management (React Query)                  │
+│              State Management (React Query)                 │
 │  Hooks: useGames, useGame, useCreateGame, etc.              │
 └──────────────────────────────┬──────────────────────────────┘
                                │
 ┌──────────────────────────────▼──────────────────────────────┐
-│         HTTP Communication (Axios)                           │
+│         HTTP Communication (Axios)                          │
 │  GET/POST/PUT/DELETE /api/games                             │
 │  GET /api/genres                                            │
 └──────────────────────────────┬──────────────────────────────┘
                                │
 ┌──────────────────────────────▼──────────────────────────────┐
-│          ASP.NET Core API Endpoints                          │
+│          ASP.NET Core API Endpoints                         │
 │  Routes: /api/games, /api/genres                            │
 └──────────────────────────────┬──────────────────────────────┘
                                │
 ┌──────────────────────────────▼──────────────────────────────┐
-│         Entity Framework Core (ORM)                          │
+│         Entity Framework Core (ORM)                         │
 │  Handles database operations and migrations                 │
 └──────────────────────────────┬──────────────────────────────┘
                                │
 ┌──────────────────────────────▼──────────────────────────────┐
-│              SQLite Database                                 │
+│              SQLite Database                                │
 │  Tables: Games, Genres                                      │
 └─────────────────────────────────────────────────────────────┘
 ```
